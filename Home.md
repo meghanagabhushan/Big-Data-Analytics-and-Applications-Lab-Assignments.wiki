@@ -10,7 +10,7 @@
 <img src = "https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-1/Documentation/ScreenShots/creating-issues.png" width="800" height="800" align="middle"><br><br>
 <p> Screenshot of the open issues </p><br>
 <img src = "https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-1/Documentation/ScreenShots/open-issues.png" width="800" height="800" align="middle"><br>
-<img src = "https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-1/Documentation/ScreenShots/open-issues2.png" width="800" height="800" align="middle"><br>
+<img src = "https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-1/Documentation/ScreenShots/open-issues2.png" width="800" height="800" align="middle"><br><br>
 <p> Screenshot of the closed issues </p><br>
 <img src = "https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-1/Documentation/ScreenShots/closed-issues.png" width="800" height="800" align="middle"><br><br>
 <p> Screenshot of the milestones </p><br>
