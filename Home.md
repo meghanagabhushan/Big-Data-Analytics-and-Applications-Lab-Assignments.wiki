@@ -5,22 +5,22 @@
 <h3 style="color:blue">Create ZenHub Tool Account. Create a board, 3 iterations, at least 5 tasks and show the analytics graph. </h3><br>
 <p> Screenshot of the Board </p><br>
 <img src = "https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-1/Documentation/ScreenShots/board-1.png" width="800" height="800" align="middle"><br>
-<img src = "https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-1/Documentation/ScreenShots/board-containing-open-issues.png" width="800" height="800" align="middle"><br>
+<img src = "https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-1/Documentation/ScreenShots/board-containing-open-issues.png" width="800" height="800" align="middle"><br><br>
 <p> Screenshot of the Issues</p><br>
-<img src = "https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-1/Documentation/ScreenShots/creating-issues.png" width="800" height="800" align="middle"><br>
+<img src = "https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-1/Documentation/ScreenShots/creating-issues.png" width="800" height="800" align="middle"><br><br>
 <p> Screenshot of the open issues </p><br>
 <img src = "https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-1/Documentation/ScreenShots/open-issues.png" width="800" height="800" align="middle"><br>
 <img src = "https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-1/Documentation/ScreenShots/open-issues2.png" width="800" height="800" align="middle"><br>
 <p> Screenshot of the closed issues </p><br>
-<img src = "https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-1/Documentation/ScreenShots/closed-issues.png" width="800" height="800" align="middle"><br>
+<img src = "https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-1/Documentation/ScreenShots/closed-issues.png" width="800" height="800" align="middle"><br><br>
 <p> Screenshot of the milestones </p><br>
-<img src = "https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-1/Documentation/ScreenShots/milestones.png" width="800" height="800" align="middle"><br>
+<img src = "https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-1/Documentation/ScreenShots/milestones.png" width="800" height="800" align="middle"><br><br>
 <p> Analytics Graph Screenshots : </p>
 <img src = "https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-1/Documentation/ScreenShots/burndownchart1.png" width="800" height="800" align="middle"><br>
 <img src = "https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-1/Documentation/ScreenShots/burndownchart2.png" width="800" height="800" align="middle"><br>
 <img src = "https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-1/Documentation/ScreenShots/burndownchart3.png" width="800" height="800" align="middle"><br>
 <img src = "https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-1/Documentation/ScreenShots/burndownchart4.png" width="800" height="800" align="middle"><br>
-<img src = "https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-1/Documentation/ScreenShots/burndownchart5.png" width="800" height="800" align="middle"><br>
+<img src = "https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-1/Documentation/ScreenShots/burndownchart5.png" width="800" height="800" align="middle"><br><br>
 
 
 
