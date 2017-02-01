@@ -22,12 +22,12 @@ collect returns the elements of the dataset as an array back to the driver progr
 
 <h3>Screen Shots of the output File </h3><br>
 
-<img src=""><br>
-<img src=""><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-2/Document/output2.PNG"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-2/Document/Output1.PNG"><br>
 
 <h3>Present your use case in map reduce paradigm</h3><br>
 
-<img src=""><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-2/Document/lab2-diagram.png"><br>
 
 
 
