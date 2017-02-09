@@ -6,6 +6,8 @@
 <img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-3/screenshots/linear-ip.PNG"><br>
 <p>Below is the screenshot of the error rate generated for training and testing data </p><br>
 <img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-3/screenshots/linear-op.PNG"><br>
+<p>Below is the screenshot of the files generated for Linear Regression</p><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-3/screenshots/linear-file.PNG"><br>
 <br>
 <br>
 <h1>2.Implement K-Means clustering for the clusters of the chimpanzee’s activities. Define your own data sets.</h1><br>
