@@ -15,6 +15,7 @@
 <p>below are the screenshots for num trees and and squared errors</p><br>
 <img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-4/Documentation/screenshots/numtress.PNG"><br>
 <img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-4/Documentation/screenshots/squaredErrors.PNG"><br>
+<h3>The accuracy is : 0.4</h3><br>
 <h3>Google Conversion API</h3><br>
 <p>I created smart talk using the Google Conversion API for the summary of the previous tutorial</p><br>
 <p>Here is the screenshot of the simulation of the API</p><br>
