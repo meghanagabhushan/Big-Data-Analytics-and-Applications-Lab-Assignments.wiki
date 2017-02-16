@@ -3,20 +3,21 @@
 <p>The data set chosen for this tutorial contains images of animals. We are classifying these images so that it becomes easy to identify the animals.</p><br>
 <p>The image dataset is classified into training and testing data- 75% of the data set is considered as training data and 25% of the data is considered as test data.</p><br>
 <p>The training data is clustered and key descriptors are generated.Below is the screenshot of the key descriptors</p><br>
-<img src=""><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-4/Documentation/screenshots/key_descriptors.PNG"><br>
 <p>The images are assigned with feature vectors using Histogram. Below is the screenshot of the generated Histogram.</p><br>
-<img src=""><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-4/Documentation/screenshots/histogram.PNG"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-4/Documentation/screenshots/histogram.PNG"><br>
 <p>The model is built using the above steps and the confusion matrix is generated as shown below-</p><br>
-<img src=""><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-4/Documentation/screenshots/confusionMatrix.PNG"><br>
 <p>The test data will be given as the input to the model and accuracy is determined. </p><br>
 <p>The test error is the range 0.03 to 0.09</p>
 <p>below are the screenshots for num trees and and squared errors</p><br>
-<img src=""><br>
-<img src=""><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-4/Documentation/screenshots/numtress.PNG"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-4/Documentation/screenshots/squaredErrors.PNG"><br>
 <h3>Google Conversion API</h3><br>
 <p>I created smart talk using the Google Conversion API for the summary of the previous tutorial</p><br>
 <p>Here is the screenshot of the simulation of the API</p><br>
-<img src="">
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-4/Documentation/screenshots/simulator.PNG">
 <p>Here is the screenshot of the intendation.</p>
-<img src="">
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-4/Documentation/screenshots/indent1.PNG">
 
