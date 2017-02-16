@@ -1,7 +1,8 @@
 <h1>Lab Assignment - 4 </h1><br>
 <h3>Write a spark program for the following Machine Learning Tasks.Create your own dataset for Image Classification Problem. Use the workflow as discussed in the Tutorial 4 Session using Decision Tree Algorithm. Report the accuracy and confusion matrix obtained.</h3><br>
 <p>The data set chosen for this tutorial contains images of animals. We are classifying these images so that it becomes easy to identify the animals.</p><br>
-<p>The image dataset is classified into training and testing data- 75% of the data set is considered as training data and 25% of the data is considered as test data.</p><br>
+<p>The image dataset is classified into training and testing data- 75% of the data set is considered as training data and 25% of the data is considered as test data. Here is the screenshot of sample dataset considered</p><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-4/Documentation/screenshots/data.PNG"><br>
 <p>The training data is clustered and key descriptors are generated.Below is the screenshot of the key descriptors</p><br>
 <img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-4/Documentation/screenshots/key_descriptors.PNG"><br>
 <p>The images are assigned with feature vectors using Histogram. Below is the screenshot of the generated Histogram.</p><br>
