@@ -4,6 +4,9 @@
 <p>The image dataset is classified into training and testing data- 75% of the data set is considered as training data and 25% of the data is considered as test data. Here is the screenshot of sample dataset considered</p><br>
 <img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-4/Documentation/screenshots/data.PNG"><br>
 <p>The training data is clustered and key descriptors are generated.Below is the screenshot of the key descriptors using <b>Decision Tree Algorithm</b></p><br>
+<p>Here is a code snippet.Here, constructor takes the training set and the attributes to use for building the tree.</p><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-4/Documentation/screenshots/dect.PNG"><br>
+<br>
 <img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-4/Documentation/screenshots/key_descriptors.PNG"><br>
 <p>The images are assigned with feature vectors using Histogram. Below is the screenshot of the generated Histogram.</p><br>
 <img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-4/Documentation/screenshots/histogram.PNG"><br>
