@@ -19,29 +19,30 @@
 <h3>Write a client application using the Spark API to connecting between Spark and your client. Your client can be either Web application or Android application.</h3><br>
 <p>The following screenshots show the web application created for this tutorial</p><br>
 <p>Following is the screenshot of image set in the web application</p>
-<img src=""><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssigment-5/Documentation/Screenshots/3.PNG"><br>
 <p>Following are the right predictions</p><br>
-<img src=""><br>
-<img src=""><br>
-<img src=""><br>
-<img src=""><br>
-<img src=""><br>
-<img src=""><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssigment-5/Documentation/Screenshots/2.PNG"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssigment-5/Documentation/Screenshots/4.PNG"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssigment-5/Documentation/Screenshots/5.PNG"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssigment-5/Documentation/Screenshots/6.PNG"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssigment-5/Documentation/Screenshots/7.PNG"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssigment-5/Documentation/Screenshots/Capture.PNG"><br>
 <p>Following is the example of a wrong prediction</p>
-<img src=""><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssigment-5/Documentation/Screenshots/w1.PNG"><br>
 
 <h3>Google Conversion API</h3><br>
 <p>I created smart talk using the Google Conversion API for the summary of the previous tutorial</p><br>
 <p>Here are the Heroku Deployment Steps</p><br>
-<img src=""><br>
-<img src=""><br>
-<img src=""><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssigment-5/Documentation/Screenshots/h1.PNG"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssigment-5/Documentation/Screenshots/h2.PNG"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssigment-5/Documentation/Screenshots/h3.PNG"><br>
 <p>Heroku URL : meghaapp.herokuapp.com/webhook</p>
 <p>Here is the intents for the video</p><br>
-<img src=""><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssigment-5/Documentation/Screenshots/ga1.PNG"><br>
 <p>Here is the screenshot of the simulation of the API</p><br>
-<img src=""><br>
-<img src=""><br>
-<img src=""><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssigment-5/Documentation/Screenshots/welcome-intent.PNG"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssigment-5/Documentation/Screenshots/ga2.PNG"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssigment-5/Documentation/Screenshots/ga3.PNG"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssigment-5/Documentation/Screenshots/ga4.PNG"><br>
 
 
