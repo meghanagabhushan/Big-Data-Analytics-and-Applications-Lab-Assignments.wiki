@@ -32,8 +32,16 @@
 
 <h3>Google Conversion API</h3><br>
 <p>I created smart talk using the Google Conversion API for the summary of the previous tutorial</p><br>
+<p>Here are the Heroku Deployment Steps</p><br>
+<img src=""><br>
+<img src=""><br>
+<img src=""><br>
+<p>Heroku URL : meghaapp.herokuapp.com/webhook</p>
+<p>Here is the intents for the video</p><br>
+<img src=""><br>
 <p>Here is the screenshot of the simulation of the API</p><br>
-<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-4/Documentation/screenshots/simulator.PNG">
-<p>Here is the screenshot of the intendation.</p>
-<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-4/Documentation/screenshots/indent1.PNG">
+<img src=""><br>
+<img src=""><br>
+<img src=""><br>
+
 
