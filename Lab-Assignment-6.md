@@ -22,7 +22,7 @@
 <p>Here is the screenshot of the code snippet</p><br>
 <img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-6/Documentation/screenshots/q2/clarifai/code.PNG"><br><br>
 <p>Screenshot of the Application</p><br>
-<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-6/Documentation/screenshots/q2/clarifai/c1.jpg" width="300" height="500"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-6/Documentation/screenshots/q2/clarifai/c1.jpg" width="300" height="500"><br><br><br>
 <img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-6/Documentation/screenshots/q2/clarifai/c2.jpg" width="300" height="500"><br><br>
 <h3>Image classification (fuzzy) and object detection through the Spark API </h3><br>
 <p>The dataset containing the images of cat,dog and lion were collected. Fuzzy Logic was implemented on these in an app to know the predictions.Here are the screenshots.</p><br>
