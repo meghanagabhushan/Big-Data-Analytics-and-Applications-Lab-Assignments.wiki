@@ -3,7 +3,11 @@
 <p>This dataset is made up of 1797 8x8 images. This dataset is provided by scikit-learn</p><br>
 <p>The dataset can be downloaded from the below URL</p><br>
 <p>http://archive.ics.uci.edu/ml/machine-learning-databases/pendigits/</p><br>
-<p>Here is the screenshot of the data and the execution</p><br>
+<p>Here is the screenshot of the data set</p><br>
+<img src=""><br>
+<p>Here is the screenshot of the training execution</p><br>
+<img src=""><br>
+<p>Here is the screenshot of the testing execution</p><br>
 <img src=""><br>
 <h2>The accuracy is 0.914</h2>
 <h3>Visualizations(Tensor Board): training and testing both. </h3><br>
