@@ -29,13 +29,13 @@
 <img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-8/documentation/screenshots/vr6.jpg"><br>
 <img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-8/documentation/screenshots/vr7.jpg"><br>
 <h2>Game : Treasure Hunt</h2><br>
-<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-8/documentation/screenshots/th1.jpg"><br>
-<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-8/documentation/screenshots/th2.jpg"><br>
-<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-8/documentation/screenshots/th3.jpg"><br>
-<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-8/documentation/screenshots/th4.jpg"><br>
-<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-8/documentation/screenshots/th5.jpg"><br>
-<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-8/documentation/screenshots/th6.jpg"><br>
-<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-8/documentation/screenshots/th7.jpg"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-8/documentation/screenshots/th1.png"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-8/documentation/screenshots/th2.png"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-8/documentation/screenshots/th3.png"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-8/documentation/screenshots/th4.png"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-8/documentation/screenshots/th5.png"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-8/documentation/screenshots/th6.png"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-8/documentation/screenshots/th7.png"><br>
 <a href="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LabAssignment-8/source">Source Code</a><br>
 <p>References</p><br>
 https://developers.google.com/vr/android/samples/treasure-hunt
