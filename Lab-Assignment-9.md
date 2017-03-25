@@ -4,11 +4,11 @@
 <p>Screenshot of starting tensor board</p><br>
 <img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-9/Documentation/Screenshots/8.PNG"><br>
 <p>Screenshots of the accuracy</p><br>
-<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LabAssignment-9/Documentation/Screenshots/9.PNG"><br>
-<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LabAssignment-9/Documentation/Screenshots/10.PNG"><br>
-<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LabAssignment-9/Documentation/Screenshots/11.PNG"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-9/Documentation/Screenshots/9.PNG"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-9/Documentation/Screenshots/10.PNG"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-9/Documentation/Screenshots/11.PNG"><br>
 <p>Screenshot of the generated log file</p><br>
-<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LabAssignment-9/documentation/Screenshots/1.PNG"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LabAssignment-9/Documentation/Screenshots/1.PNG"><br>
 <p>Screenshots of the Graphical visualization</p><br>
 <img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LabAssignment-9/documentation/screenshots/2.png"><br>
 <img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LabAssignment-9/documentation/screenshots/3.png"><br>
