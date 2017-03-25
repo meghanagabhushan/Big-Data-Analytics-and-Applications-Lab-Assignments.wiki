@@ -2,13 +2,13 @@
 <h3> 1. Tensor Flow </h3><br>
 <p>CNN model for image classification for the datasets is implemented </p><br>
 <p>Screenshot of starting tensor board</p><br>
-<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LabAssignment-9/documentation/screenshots/8.png"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LabAssignment-9/Documentation/Screenshots/8.png"><br>
 <p>Screenshots of the accuracy</p><br>
-<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LabAssignment-9/documentation/screenshots/9.png"><br>
-<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LabAssignment-9/documentation/screenshots/10.png"><br>
-<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LabAssignment-9/documentation/screenshots/11.png"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LabAssignment-9/Documentation/Screenshots/9.png"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LabAssignment-9/Documentation/Screenshots/10.png"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LabAssignment-9/Documentation/Screenshots/11.png"><br>
 <p>Screenshot of the generated log file</p><br>
-<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LabAssignment-9/documentation/screenshots/1.png"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LabAssignment-9/documentation/Screenshots/1.png"><br>
 <p>Screenshots of the Graphical visualization</p><br>
 <img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LabAssignment-9/documentation/screenshots/2.png"><br>
 <img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/tree/master/LabAssignment-9/documentation/screenshots/3.png"><br>
