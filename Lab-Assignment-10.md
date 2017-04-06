@@ -16,3 +16,13 @@
 <br>
 <br>
 <h3>Develop a Web-based Application for Visual Question Answering that is relevant to your own project including the following featuresa.Web application for Visual Question answering b.Connect the web application to TensorFlow API</h3><br>
+<p>Here are the sceenshots of the run and the predictions for the chosen dataset of ants, dolphin and crocodile</p><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-10/Documentation/Screenshots/run.JPG"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-10/Documentation/Screenshots/predict1.JPG"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-10/Documentation/Screenshots/predict2.JPG"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-10/Documentation/Screenshots/predict3.JPG"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-10/Documentation/Screenshots/predict4.JPG"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-10/Documentation/Screenshots/predict5.JPG"><br>
+<br>
+<br>
+<a href="https://www.dropbox.com/s/ua9egogt5iv3ujn/tensorflow-cnn-web.tar.gz?dl=0">Source Code Link</a>
