@@ -4,7 +4,12 @@ b.Generate 4 captions for each image. (Beam Search k=4)<br></h3>
 <p>The captions were generated for the datasets.</p><br>
 <img src=""><br>
 <p>4 captions were generated for the selected two images</p><br>
-<img src=""><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-11/Documentation/Screenshots/lab11-a.PNG"><br>
+<p>The images chosen were</p><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-11/Documentation/Screenshots/lab11-c.PNG"><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-11/Documentation/Screenshots/lab11-d.PNG"><br>
+<p>The predictions were</p><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-11/Documentation/Screenshots/lab11-b.PNG"><br>
 <h3>Web based Q and A<br>
 a.Develop a web based question and answering system similar to that covered in class.<br>
 b.Develop Q & A that is related to your project.</h3><br>
