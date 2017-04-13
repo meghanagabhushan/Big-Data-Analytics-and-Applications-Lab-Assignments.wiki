@@ -2,7 +2,7 @@
 a.Generate captions for your own dataset that is not covered in class tutorial using the model provided.<br>
 b.Generate 4 captions for each image. (Beam Search k=4)<br></h3>
 <p>The captions were generated for the datasets.</p><br>
-<img src=""><br>
+<img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-11/Documentation/Screenshots/lab11-e.PNG"><br>
 <p>4 captions were generated for the selected two images</p><br>
 <img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-11/Documentation/Screenshots/lab11-a.PNG"><br>
 <p>The images chosen were</p><br>
@@ -43,3 +43,5 @@ b.Develop Q & A that is related to your project.</h3><br>
 <img src="https://github.com/meghanagabhushan/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LabAssignment-9/Documentation/Screenshots/a3.PNG"><br>
 <br>
 <br>
+<a href="">Source code question-1</a><br>
+<a href="">Source code question-2</a>
